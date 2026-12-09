@@ -7,3 +7,18 @@ app.get('/health', (req, res) => {
 res.json({ status: 'healthy' });
 });
 module.exports = app;
+app.get('/version', (req, res) => {
+res.json({ version: '1.0.0' });
+});
+app.get('/version', (req, res) => {
+res.json({ version: '1.0.0' });
+});
+app.get('/version', (req, res) => {
+res.json({ version: '1.0.0'});
+});
+app.get('/version', (req, res) => {
+res.json({ version: '1.0.0' });
+});
+app.get('/version', (req, res) => {
+res.json({ version: '1.0.0' });
+});
