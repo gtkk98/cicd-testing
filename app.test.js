@@ -12,3 +12,8 @@ expect(response.status).toBe(200);
 expect(response.body.status).toBe('healthy');
 });
 });
+test('GET /version resturns version info', async () => {
+const response = await request(app).get('/version');
+expect(response.status).toBe(200);
+expect(response.body.version).toBe('1.0.0');
+});
